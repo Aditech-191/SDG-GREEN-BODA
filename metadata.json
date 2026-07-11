@@ -1,0 +1,6 @@
+{
+  "name": "GreenBoda Transit & Safety Hub",
+  "description": "A sustainable motorcycle taxi (Boda Boda) transport system managing driver schedules, real-time traffic-optimized routes, dynamic surge pricing, local language safety assistants, and AI-powered community feedback analysis.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
